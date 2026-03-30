@@ -1,38 +1,57 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Text Formatting Example</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Text Formatting Example</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 1rem;
+      max-width: 900px;
+      color: #111;
+    }
+    header h1 { margin: 0 0 1rem 0; font-size: 1.5rem; }
+    mark { background: #fffb91; padding: 0 .12em; border-radius: 2px; }
+    del { color: #9b1b1b; text-decoration: line-through; }
+    ins { color: #0b6623; text-decoration: none; border-bottom: 2px solid #c7f0c7; background: #f6fff2; padding: 0 .06em; }
+    small { color: #555; font-size: 0.9em; }
+    hr { border: 0; height: 1px; background: #e6e6e6; margin: 2rem 0; }
+    footer { margin-top: 2rem; color: #666; font-size: 0.95rem; }
+  </style>
 </head>
 <body>
+  <main>
+    <header>
+      <h1>HTML Text Formatting Tags</h1>
+    </header>
 
-    <h1>HTML Text Formatting Tags</h1>
+    <p>This is an example of <del>deleted</del> text.</p>
 
-    <p>
-        This is an example of <del>deleted</del> text.
-    </p>
+    <p>This is an example of <ins datetime="2026-03-30">inserted</ins> text.</p>
 
-    <p>
-        This is an example of <ins>inserted</ins> text.
-    </p>
+    <p>This is an example of <mark>marked</mark> text.</p>
 
-    <p>
-        This is an example of <mark>marked</mark> text.
-    </p>
-
-    <p>
-        This is an example of <small>small</small> text.
-    </p>
+    <p>This is an example of <small>small</small> text.</p>
 
     <hr>
 
-    <h2>Combined Example</h2>
-
-    <p>
-        The original price was <del>₹1000</del> 
-        <ins>₹800</ins> only. 
-        <mark>Limited Offer!</mark> 
+    <section aria-labelledby="combined-example">
+      <h2 id="combined-example">Combined Example</h2>
+      <p>
+        The original price was <del>₹1000</del>
+        <ins datetime="2026-03-30">₹800</ins> only.
+        <mark>Limited Offer!</mark>
         <small>(Terms and conditions apply)</small>
-    </p>
+      </p>
+    </section>
+  </main>
 
+  <footer>
+    <p>Example demonstrating del, ins, mark, and small elements.</p>
+  </footer>
 </body>
 </html>
